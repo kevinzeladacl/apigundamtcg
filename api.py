@@ -1,5 +1,6 @@
 from fastapi import FastAPI, HTTPException, BackgroundTasks
 from fastapi.responses import JSONResponse
+from fastapi.middleware.cors import CORSMiddleware
 import pandas as pd
 import os
 import sys
@@ -18,6 +19,15 @@ app = FastAPI(
     title="Gundam Card Prices API",
     description="API para obtener precios de cartas de Gundam Card Game",
     version="1.0.0"
+)
+
+# Configurar CORS
+app.add_middleware(
+    CORSMiddleware,
+    allow_origin_regex=r"^https?://(localhost:4200|localhost:3000|.*\.tcgapp\.dev|tcgapp\.dev)$",
+    allow_credentials=True,
+    allow_methods=["*"],
+    allow_headers=["*"],
 )
 
 # Global state for background operations
