@@ -42,7 +42,8 @@ URLS = [
     'https://www.tcgplayer.com/categories/trading-and-collectible-card-games/gundam-card-game/price-guides/starter-deck-01-heroic-beginnings',
     'https://www.tcgplayer.com/categories/trading-and-collectible-card-games/gundam-card-game/price-guides/starter-deck-02-wings-of-advance',
     'https://www.tcgplayer.com/categories/trading-and-collectible-card-games/gundam-card-game/price-guides/starter-deck-03-zeons-rush',
-    'https://www.tcgplayer.com/categories/trading-and-collectible-card-games/gundam-card-game/price-guides/starter-deck-04-seed-strike'
+    'https://www.tcgplayer.com/categories/trading-and-collectible-card-games/gundam-card-game/price-guides/starter-deck-04-seed-strike',
+    'https://www.tcgplayer.com/categories/trading-and-collectible-card-games/gundam-card-game/price-guides/newtype-rising'
 ]
 
 def get_today_filename() -> str:
